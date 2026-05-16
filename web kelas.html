@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Portal | Class 8-B Orbit</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        /* Opening Hero ala Web Sekolah */
+        .hero-opening {
+            background: linear-gradient(rgba(88, 28, 135, 0.7), rgba(88, 28, 135, 0.7)), 
+                        url('https://images.unsplash.com/photo-1523050853064-8521a30d087f?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        #mobile-menu {
+            transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateX(100%);
+        }
+        #mobile-menu.active { transform: translateX(0); }
+
+        .section-card {
+            background: white;
+            border-radius: 2rem;
+            box-shadow: 0 10px 40px -10px rgba(124, 58, 237, 0.1);
+            border: 1px solid #f3e8ff;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <nav class="fixed w-full z-[100] glass-nav border-b border-purple-100 py-4 px-6 md:px-[10%] flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-purple-700 rounded-lg flex items-center justify-center font-bold text-white">8B</div>
+            <div class="text-xl font-extrabold text-purple-900 tracking-tight">ORBIT<span class="text-gray-400">CLASS</span></div>
+        </div>
+        
+        <button id="menu-btn" class="z-[110] p-2 hover:bg-purple-50 rounded-full transition">
+            <svg id="menu-icon" class="h-8 w-8 text-purple-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+        </button>
+    </nav>
+
+    <div id="mobile-menu" class="fixed top-0 right-0 h-full w-full md:w-[350px] bg-white z-[105] shadow-2xl flex flex-col p-10 pt-24 space-y-6">
+        <h3 class="text-xs font-bold text-purple-400 uppercase tracking-widest">Navigasi Utama</h3>
+        <a href="#home" class="menu-item text-2xl font-bold hover:text-purple-600 transition">Beranda</a>
+        <a href="#tentang" class="menu-item text-2xl font-bold hover:text-purple-600 transition">Tentang Kelas</a>
+        <a href="#atlet" class="menu-item text-2xl font-bold hover:text-purple-600 transition">Profil Atlet</a>
+        <a href="#gamer" class="menu-item text-2xl font-bold hover:text-purple-600 transition">E-Sport Gamer</a>
+        <a href="#prestasi" class="menu-item text-2xl font-bold hover:text-purple-600 transition">Prestasi</a>
+        <a href="#dokumentasi" class="menu-item text-2xl font-bold hover:text-purple-600 transition">Dokumentasi</a>
+        <a href="#contact" class="menu-item text-2xl font-bold hover:text-purple-600 transition">Kritik & Saran</a>
+        <div class="pt-6 border-t">
+            <button class="w-full bg-purple-700 text-white py-4 rounded-xl font-bold hover:bg-purple-800 shadow-lg transition">LOGIN PRIVATE</button>
+        </div>
+    </div>
+
+    <section id="home" class="hero-opening h-screen flex items-center justify-center text-center px-6">
+        <div class="max-w-4xl text-white">
+            <span class="bg-white/20 backdrop-blur-md px-4 py-2 rounded-full text-xs font-bold tracking-[0.2em] uppercase mb-6 inline-block border border-white/30">Official Website</span>
+            <h1 class="text-5xl md:text-8xl font-black mb-8 leading-tight drop-shadow-2xl">Selamat Datang di <br> Keluarga Besar 8B</h1>
+            <p class="text-lg md:text-xl opacity-90 mb-10 font-medium leading-relaxed max-w-2xl mx-auto">
+                Wadah aspirasi, prestasi, dan dokumentasi digital seluruh anggota Orbit Class. Bersinergi untuk masa depan yang lebih cerah.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#tentang" class="bg-white text-purple-900 px-8 py-4 rounded-full font-bold shadow-xl hover:bg-purple-100 transition">Baca Profil</a>
+                <a href="#contact" class="bg-purple-600/30 backdrop-blur-md border border-white/50 text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="py-24 px-6 md:px-[15%]">
+        <div class="section-card p-10 md:p-16 flex flex-col md:flex-row gap-12 items-center">
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-black text-purple-900 mb-6">Mengenal Lebih Dekat <br> Orbit Class.</h2>
+                <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                    <strong>Orbit Class</strong> adalah nama resmi dari kelas 8B angkatan 2026. Nama "Orbit" dipilih karena kami percaya bahwa setiap individu di kelas ini memiliki jalurnya masing-masing untuk bersinar, namun tetap terikat dalam satu gaya gravitasi yang sama: <strong>Keluarga.</strong>
+                </p>
+                <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                    Terdiri dari 32 siswa dengan latar belakang yang berbeda, kami menjunjung tinggi nilai solidaritas dan keterbukaan. Di sini, tidak ada yang ditinggalkan, baik dalam urusan akademik maupun non-akademik.
+                </p>
+            </div>
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <div class="h-40 bg-purple-100 rounded-3xl flex items-center justify-center text-3xl">🤝</div>
+                <div class="h-40 bg-purple-200 rounded-3xl flex items-center justify-center text-3xl">📚</div>
+                <div class="h-40 bg-purple-300 rounded-3xl flex items-center justify-center text-3xl">✨</div>
+                <div class="h-40 bg-purple-500 rounded-3xl flex items-center justify-center text-3xl">🏆</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="atlet" class="py-24 px-6 md:px-[15%] bg-purple-900 text-white">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-black mb-4">Profil Atlet Kelas</h2>
+            <div class="w-24 h-2 bg-purple-400 mx-auto rounded-full"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+            <div class="bg-white/10 p-10 rounded-[3rem] border border-white/10 hover:bg-white/20 transition">
+                <div class="text-5xl mb-6">🏃‍♂️</div>
+                <h3 class="text-2xl font-bold mb-4 italic">Ketahanan Fisik & Mental</h3>
+                <p class="text-purple-100 leading-relaxed mb-6">
+                    Tim atlet kami bukan hanya sekadar hobi. Mereka adalah perwakilan kelas di berbagai ajang olahraga sekolah. Dari <strong>Futsal, Basket, hingga Atletik</strong>, anggota kelas 8B selalu menempati posisi *starting lineup* di tim inti sekolah.
+                </p>
+                <div class="space-y-3 font-semibold text-sm">
+                    <div class="flex justify-between border-b border-white/20 pb-2"><span>Juara 1 Futsal Cup</span><span>2026</span></div>
+                    <div class="flex justify-between border-b border-white/20 pb-2"><span>Medali Emas Lari 100m</span><span>2025</span></div>
+                </div>
+            </div>
+            <div class="bg-white rounded-[3rem] p-10 text-purple-900 shadow-2xl">
+                <h4 class="text-xl font-bold mb-4">Filosofi Atlet Kami</h4>
+                <p class="italic text-gray-500">"Kemenangan di lapangan hanyalah bonus, tujuan utama kami adalah membawa nama harum kelas dengan sportivitas dan kerjasama tim yang solid."</p>
+                <div class="mt-8 h-48 bg-purple-50 rounded-2xl flex items-center justify-center font-bold text-purple-300">FOTO ATLET/PIALA DISINI</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gamer" class="py-24 px-6 md:px-[15%]">
+        <div class="flex flex-col md:flex-row gap-16 items-center">
+            <div class="md:w-1/2 order-2 md:order-1">
+                <div class="relative rounded-[3rem] overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=2070&auto=format&fit=crop" class="w-full">
+                </div>
+            </div>
+            <div class="md:w-1/2 order-1 md:order-2">
+                <h2 class="text-4xl font-black text-purple-900 mb-6">Elite Gamer & <br> E-Sport Talent.</h2>
+                <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                    Di era digital, kami melihat gaming sebagai cabang olahraga mental yang serius. Kelas kami memiliki skuad <strong>Mobile Legends, PUBG, dan Valorant</strong> yang kompetitif.
+                </p>
+                <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                    Para *gamers* 8B bukan sekadar main, mereka belajar tentang <strong>Micro-Macro strategy</strong>, koordinasi tim secara instan, dan pengambilan keputusan di bawah tekanan tinggi. Kami sering mengadakan *sparring* antar kelas untuk mengasah *chemistry*.
+                </p>
+                <div class="flex gap-4">
+                    <span class="bg-purple-100 text-purple-700 px-5 py-2 rounded-full font-bold text-sm">Squad MLBB: Mythic Only</span>
+                    <span class="bg-purple-100 text-purple-700 px-5 py-2 rounded-full font-bold text-sm">Top 3 School Tournament</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dokumentasi" class="py-24 px-6 md:px-[10%] bg-white">
+        <h2 class="text-4xl font-black mb-12 text-center text-purple-900">Galeri Memori</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+            <div class="h-64 bg-gray-100 rounded-3xl overflow-hidden shadow-lg"><img src="https://via.placeholder.com/800x600" class="w-full h-full object-cover"></div>
+            <div class="h-64 bg-gray-100 rounded-3xl overflow-hidden shadow-lg"><img src="https://via.placeholder.com/800x600" class="w-full h-full object-cover"></div>
+            <div class="h-64 bg-gray-100 rounded-3xl overflow-hidden shadow-lg"><img src="https://via.placeholder.com/800x600" class="w-full h-full object-cover"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 md:px-[15%]">
+        <div class="section-card p-10 md:p-16">
+            <h2 class="text-4xl font-black text-center mb-10 text-purple-900">Kritik & Saran</h2>
+            <form class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Nama Lengkap" class="w-full p-5 bg-purple-50 rounded-2xl outline-none focus:ring-2 focus:ring-purple-500 transition">
+                    <input type="email" placeholder="Email (Opsional)" class="w-full p-5 bg-purple-50 rounded-2xl outline-none focus:ring-2 focus:ring-purple-500 transition">
+                </div>
+                <textarea rows="5" placeholder="Berikan saran membangun untuk kelas kami..." class="w-full p-5 bg-purple-50 rounded-2xl outline-none focus:ring-2 focus:ring-purple-500 transition"></textarea>
+                <button class="w-full bg-purple-700 text-white py-5 rounded-2xl font-bold text-lg hover:bg-purple-800 shadow-xl transition">Kirim Suara Anda</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-purple-950 text-white py-20 px-6 md:px-[15%] border-t-8 border-purple-800">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-16 mb-12">
+            <div>
+                <h4 class="text-2xl font-bold mb-6 text-purple-400">ORBITCLASS.</h4>
+                <p class="text-purple-200/60 leading-relaxed">Representasi digital solidaritas kelas 8B. Dibangun untuk menginspirasi angkatan-angkatan selanjutnya.</p>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-6">Tautan Cepat</h4>
+                <ul class="space-y-4 text-purple-200/80">
+                    <li><a href="#home" class="hover:text-white transition">Dashboard Beranda</a></li>
+                    <li><a href="#atlet" class="hover:text-white transition">Informasi Atlet</a></li>
+                    <li><a href="#gamer" class="hover:text-white transition">Dunia Gamer</a></li>
+                    <li><a href="#dokumentasi" class="hover:text-white transition">Galeri Foto</a></li>
+                    <li><a href="#contact" class="hover:text-white transition">Formulir Saran</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-6">Kontak Resmi</h4>
+                <p class="text-purple-200/80 mb-2">📸 @Eight B_Instagram</p>
+                <p class="text-purple-200/80 mb-2">🎬 @Eight B_TikTok</p>
+                <p class="text-purple-200/80">📧 Eight B@sch.id</p>
+            </div>
+        </div>
+        <div class="text-center pt-10 border-t border-white/10 text-purple-400 text-xs font-bold uppercase tracking-widest">
+            © 2026 ORBIT CLASS. ALL RIGHTS RESERVED RIZZ.
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            if(mobileMenu.classList.contains('active')) {
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />';
+            } else {
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />';
+            }
+        });
+
+        // Tutup menu saat klik link
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />';
+            });
+        });
+    </script>
+</body>
+</html>
